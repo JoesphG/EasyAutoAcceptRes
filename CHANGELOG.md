@@ -4,6 +4,7 @@
 
 - Renamed to EasyAutoAcceptRes, the CurseForge project name. The folder changes,
   so the two settings reset once.
+- Interface 120105, for patch 12.1.5.
 
 ## 1.0.0
 
