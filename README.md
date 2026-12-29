@@ -1,5 +1,15 @@
 # EasyAutoAcceptRes
 
+**EasyAutoAcceptRes is deprecated. Version 1.0.2 is the final release.**
+
+EllesmereUI now includes automatic resurrection acceptance. To switch, disable
+EasyAutoAcceptRes and enable **Auto-Accept Resurrection** under **Quality of
+Life** in EllesmereUI. For battle resurrections, open the cog next to the
+setting and turn on **Accept Combat Resurrections**. This option is off by default.
+
+If you use EasyAutoAcceptRes on its own, this release keeps your settings and
+commands. The addon will no longer receive updates.
+
 Accepts resurrection offers in World of Warcraft the moment they arrive, so a
 wipe recovery is one click shorter for everyone waiting on you.
 

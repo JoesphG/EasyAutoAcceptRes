@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2
+
+- EasyAutoAcceptRes is deprecated. This is the final release.
+- To switch to EllesmereUI, disable EasyAutoAcceptRes and enable **Quality of Life → Auto-Accept Resurrection** in EllesmereUI.
+- For battle resurrections, open the cog and enable **Accept Combat Resurrections**.
+- Existing commands and settings still work.
+
 ## 1.0.1
 
 - Renamed to EasyAutoAcceptRes, the CurseForge project name. The folder changes,

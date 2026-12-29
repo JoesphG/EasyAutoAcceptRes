@@ -3,6 +3,16 @@ Source for the CurseForge project description. There is no API for it, so it
 is pasted by hand into the Description editor with the format set to Markdown.
 -->
 
+**EasyAutoAcceptRes is deprecated. Version 1.0.2 is the final release.**
+
+EllesmereUI now includes automatic resurrection acceptance. To switch, disable
+EasyAutoAcceptRes and enable **Auto-Accept Resurrection** under **Quality of
+Life** in EllesmereUI. For battle resurrections, open the cog next to the
+setting and turn on **Accept Combat Resurrections**. This option is off by default.
+
+If you use EasyAutoAcceptRes on its own, this release keeps your settings and
+commands. The addon will no longer receive updates.
+
 **Accepts your resurrection the moment it arrives.**
 
 EasyAutoAcceptRes takes a resurrection offer and closes the popup, so a wipe
